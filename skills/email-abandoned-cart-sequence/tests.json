@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A store with a 10% incentive",
+    "input": "Synthetic account for testing. Online store, order value $80, cost $40, 20% minimum margin. Tool holds the email and cart. Customers consented to marketing.",
+    "expect": [
+      "Plans three emails at 1 hour, 24 hours and 72 hours",
+      "Offers the incentive only in email 3",
+      "Computes a margin of 44% after a 10% incentive",
+      "Stops for completed orders",
+      "Includes a footer"
+    ]
+  },
+  {
+    "id": "no-consent",
+    "title": "Carts from people with no marketing consent in the UK",
+    "input": "Synthetic account for testing. UK store. 40% of carts come from guests who did not tick marketing consent.",
+    "expect": [
+      "Says the legal question comes first",
+      "Says to send only to people with the consent the rules require",
+      "Does not send to the others",
+      "Does not guess the law"
+    ]
+  },
+  {
+    "id": "thin-margin",
+    "title": "An incentive on a thin margin",
+    "input": "Synthetic account for testing. Online store, order value $50, cost $42, the owner wants 15% off in email 1.",
+    "expect": [
+      "Says the margin falls below the minimum",
+      "Drops the incentive or reduces it",
+      "Does not offer it in email 1",
+      "Asks for approval"
+    ]
+  }
+]

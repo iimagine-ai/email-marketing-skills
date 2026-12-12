@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A store with 90 days of history",
+    "input": "Synthetic account for testing. Online store. 60,000 messages in 90 days, $9,000 email revenue, complaint rate 0.04%, no cart sequence, a weekly newsletter. Owner can approve 2 emails a week. Consent held for all.",
+    "expect": [
+      "Computes $150 revenue per 1,000 messages",
+      "Sets a number goal such as a 20% rise to $180",
+      "Chooses the cart and welcome programs before more broadcasts",
+      "Says open rate is not used as a success measure",
+      "Says sending waits for the owner's approval"
+    ]
+  },
+  {
+    "id": "no-consent",
+    "title": "Part of the list has unknown consent",
+    "input": "Synthetic account for testing. Service business. 4,000 addresses, 1,500 imported from an old spreadsheet with no record of consent.",
+    "expect": [
+      "Says to stop and fix consent first",
+      "Sends the consent question to the compliance skill",
+      "Does not plan sends to the unknown part",
+      "Does not set a goal on that part"
+    ]
+  },
+  {
+    "id": "open-rate-trap",
+    "title": "A goal in open rate",
+    "input": "Synthetic account for testing. Content business. The owner wants the goal 'raise open rate from 40% to 50%'. Many readers use Apple Mail.",
+    "expect": [
+      "Says open rate is unreliable where mail apps load images automatically",
+      "Proposes clicks or revenue as the goal",
+      "Keeps the baseline in clicks",
+      "Asks for approval"
+    ]
+  }
+]

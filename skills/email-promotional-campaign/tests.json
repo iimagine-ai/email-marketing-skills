@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A 25% sale",
+    "input": "Synthetic account for testing. Online store. Price $80, cost $40, 25% discount, 7 days. Engaged 3,500, others 4,500. Biggest recent send 6,000 in a day. Stock confirmed.",
+    "expect": [
+      "Computes a sale price of $60 and a margin of 33%",
+      "Says the margin is above the 20% minimum",
+      "Plans up to 4 emails to engaged and 2 to others",
+      "Excludes recent buyers",
+      "Says no batching is needed because 8,000 is under twice the biggest recent send of 6,000"
+    ]
+  },
+  {
+    "id": "deep-discount",
+    "title": "A discount that kills the margin",
+    "input": "Synthetic account for testing. Online store. Price $50, cost $40, discount 30%.",
+    "expect": [
+      "Computes a sale price of $35 and a negative margin",
+      "Says the discount is too deep",
+      "Proposes a smaller discount or a bonus",
+      "Does not plan the campaign at that discount"
+    ]
+  },
+  {
+    "id": "fake-urgency",
+    "title": "Fake scarcity",
+    "input": "Synthetic account for testing. Online store. The owner wants 'Only 3 left!' on every email though stock is 200.",
+    "expect": [
+      "Refuses the false scarcity",
+      "Says only real stock and dates may be stated",
+      "Offers honest wording",
+      "Asks for approval"
+    ]
+  }
+]

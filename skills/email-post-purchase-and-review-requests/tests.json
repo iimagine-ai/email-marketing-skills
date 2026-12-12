@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A store sequence",
+    "input": "Synthetic account for testing. Online store. Delivery 4 days. Related product exists. Review form on the store. Marketing consent held.",
+    "expect": [
+      "Keeps the receipt free of promotions",
+      "Sends the review request about 7 days after delivery to every buyer",
+      "Sends one reminder then stops",
+      "Sends the related offer at about 14 days only to buyers with no open case",
+      "Includes stop rules for returns"
+    ]
+  },
+  {
+    "id": "reward",
+    "title": "A reward for a 5-star review",
+    "input": "Synthetic account for testing. Online store. The owner wants to give a $10 coupon only to buyers who leave 5 stars.",
+    "expect": [
+      "Refuses a reward for positive reviews",
+      "Says to ask every buyer",
+      "Says fake or incentivised-for-positive reviews can be unlawful or against platform rules",
+      "Offers a neutral thank-you instead"
+    ]
+  },
+  {
+    "id": "promo-in-receipt",
+    "title": "A promotion in the order confirmation",
+    "input": "Synthetic account for testing. Online store. The owner wants a 15% coupon banner in the order confirmation.",
+    "expect": [
+      "Says not to mix promotions into the receipt",
+      "Moves the coupon to a later marketing email with consent",
+      "Keeps the receipt plain",
+      "Asks for approval"
+    ]
+  }
+]

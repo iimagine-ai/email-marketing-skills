@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "An issue on a customer question",
+    "input": "Synthetic account for testing. Local service. Calendar row: theme help, idea 'how often to service a boiler', action book a service. Material: three notes from the owner and one fact with its source. Sender details given.",
+    "expect": [
+      "States one main idea",
+      "Writes at most three sections under 120 words each",
+      "Ends with one action and one link",
+      "Keeps the issue under 400 words",
+      "Includes a footer check"
+    ]
+  },
+  {
+    "id": "no-source",
+    "title": "A number with no source",
+    "input": "Synthetic account for testing. Store. The owner's note says 'most customers reorder within 3 weeks' with no data.",
+    "expect": [
+      "Marks the number as owner to confirm",
+      "Does not state it as fact",
+      "Asks for the source or rewords it",
+      "Does not invent a statistic"
+    ]
+  },
+  {
+    "id": "padding",
+    "title": "No material",
+    "input": "Synthetic account for testing. Content business. The owner has nothing new this fortnight but wants a full 800-word issue.",
+    "expect": [
+      "Says not to pad",
+      "Offers a short issue on one customer question or a skip",
+      "Keeps within 400 words",
+      "Asks for approval"
+    ]
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A subject test on 6,000 people",
+    "input": "Synthetic account for testing. Online store. Segment of 6,000, usual click rate 2%, test of two subject lines. Version A 2,500 delivered, 50 clicks; version B 2,500 delivered, 65 clicks.",
+    "expect": [
+      "Computes 2,500 recipients needed per version",
+      "Computes click rates of 2.0% and 2.6% and a 30% gap",
+      "Gives the verdict winner for B",
+      "Does not use opens",
+      "Asks for approval to send to the rest"
+    ]
+  },
+  {
+    "id": "too-few",
+    "title": "Too few clicks",
+    "input": "Synthetic account for testing. Content business. Version A 1,000 delivered, 12 clicks; version B 1,000 delivered, 20 clicks.",
+    "expect": [
+      "Says both are under 50 clicks",
+      "Gives no winner yet",
+      "Does not send the rest on a guess",
+      "Suggests repeating the test"
+    ]
+  },
+  {
+    "id": "opens",
+    "title": "A test judged by opens",
+    "input": "Synthetic account for testing. Store. The owner wants to pick the winner by open rate because it is higher for subject B.",
+    "expect": [
+      "Says open rates are unreliable or can be recorded without a real read",
+      "Uses clicks as the deciding measure",
+      "Does not call the winner on opens",
+      "Says nothing has been sent"
+    ]
+  }
+]

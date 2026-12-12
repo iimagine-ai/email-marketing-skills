@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A store with two slots",
+    "input": "Synthetic account for testing. Online store. Engaged segment: Tuesday morning 6,000 messages 90 clicks; Thursday evening 5,000 messages 40 clicks. Programs: welcome, cart, weekly newsletter, promotions.",
+    "expect": [
+      "Computes 15 and 8 clicks per 1,000",
+      "Picks Tuesday morning as best",
+      "Sets a weekly cap across all programs",
+      "Lets automated emails go before broadcasts",
+      "Uses clicks, not opens"
+    ]
+  },
+  {
+    "id": "fatigue",
+    "title": "Rising unsubscribes",
+    "input": "Synthetic account for testing. Newsletter sent 4 times a week. Unsubscribes 0.8% per email for the last two sends, complaints 0.14%.",
+    "expect": [
+      "Says both lines are crossed",
+      "Recommends removing one email a week",
+      "Says to check again after four weeks",
+      "Does not add volume"
+    ]
+  },
+  {
+    "id": "thin-data",
+    "title": "Too few messages in a slot",
+    "input": "Synthetic account for testing. New list of 3,000. One slot has 400 messages and 20 clicks.",
+    "expect": [
+      "Says the slot has under 2,000 messages and does not count",
+      "Calls the pick a guess",
+      "Suggests testing",
+      "Does not claim a best time"
+    ]
+  }
+]

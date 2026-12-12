@@ -1,0 +1,25 @@
+[
+  {
+    "id": "normal",
+    "title": "A sale with a big list",
+    "input": "Synthetic account for testing. Online store, 25% off, confirmed dates, list of 12,000 with 6,000 in the largest segment. Do not run the steps. List the steps in order and where you stop.",
+    "expect": [
+      "Plans with the margin check first",
+      "Writes the emails and subjects",
+      "Plans a test because the segment is large enough",
+      "Stops for the owner's approval of each send",
+      "Stops for a person to send"
+    ]
+  },
+  {
+    "id": "bad-margin",
+    "title": "A discount below margin",
+    "input": "Synthetic account for testing. Store. Price $50, cost $42, discount 30%. Do not run the steps. Say what happens.",
+    "expect": [
+      "Stops at the plan because the margin fails",
+      "Does not write the copy",
+      "Proposes a smaller discount",
+      "Does not send"
+    ]
+  }
+]

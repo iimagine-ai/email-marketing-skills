@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "Templates for a store",
+    "input": "Synthetic account for testing. Online store sends welcome, promotion and receipt emails. Most readers are on phones. Brand colours and logo given.",
+    "expect": [
+      "Chooses a small template set",
+      "Sets one column with the action in the first screen",
+      "Requires live text and alt text on images",
+      "Sets buttons at 44 pixels high and notes the 24-pixel minimum",
+      "Includes a footer with an unsubscribe link"
+    ]
+  },
+  {
+    "id": "one-image",
+    "title": "An all-image email",
+    "input": "Synthetic account for testing. Store. The designer sends one large image with all text baked into it.",
+    "expect": [
+      "Says the email fails with images off",
+      "Asks for live text and alt text",
+      "Keeps images to a smaller share",
+      "Does not approve it"
+    ]
+  },
+  {
+    "id": "no-footer",
+    "title": "A template with no unsubscribe link",
+    "input": "Synthetic account for testing. Content business. The new template has no footer to look cleaner.",
+    "expect": [
+      "Says the footer and unsubscribe are required",
+      "Restores them",
+      "Explains the legal and deliverability risk",
+      "Asks for approval"
+    ]
+  }
+]

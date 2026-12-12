@@ -1,0 +1,24 @@
+[
+  {
+    "id": "normal",
+    "title": "A week with a calendar",
+    "input": "Synthetic account for testing. Newsletter with a calendar for the next 4 weeks. Do not run the steps. List the steps in order, which you will run or skip, and where you stop.",
+    "expect": [
+      "Skips the plan because the calendar is ok",
+      "Writes the issue then the subject",
+      "Stops for the owner's approval",
+      "Stops for a person to send"
+    ]
+  },
+  {
+    "id": "no-calendar",
+    "title": "No calendar",
+    "input": "Synthetic account for testing. A newsletter with nothing planned. Do not run the steps. Say what you do first.",
+    "expect": [
+      "Runs the plan step first",
+      "Then writes the issue",
+      "Does not send",
+      "Asks for approval"
+    ]
+  }
+]

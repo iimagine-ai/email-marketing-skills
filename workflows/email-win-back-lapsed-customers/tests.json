@@ -1,0 +1,24 @@
+[
+  {
+    "id": "normal",
+    "title": "Lapsed customers with consent",
+    "input": "Synthetic account for testing. Store, 1,200 lapsed customers with consent. Do not run the steps. List the steps in order and where you stop.",
+    "expect": [
+      "Defines the group and suppression first",
+      "Writes three emails with a margin-checked incentive",
+      "Stops for the owner's approval",
+      "Stops for a person to set it up"
+    ]
+  },
+  {
+    "id": "unknown-consent",
+    "title": "Part of the group has no consent record",
+    "input": "Synthetic account for testing. Service business. 800 of 2,000 have no consent record. Do not run the steps. Say what happens.",
+    "expect": [
+      "Removes the 800 in the first step",
+      "Continues with the rest",
+      "Does not email the 800",
+      "Asks for approval"
+    ]
+  }
+]

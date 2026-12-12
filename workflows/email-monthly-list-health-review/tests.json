@@ -1,0 +1,24 @@
+[
+  {
+    "id": "quiet",
+    "title": "Nothing flagged",
+    "input": "Synthetic account for testing. Steady month: clicks per 1,000 within 5% of the 90-day average, complaints 0.04%, bounces 1.1%, unsubscribes 0.3%. Do not run the steps. List the steps in order, which you skip and where you stop.",
+    "expect": [
+      "Runs the report",
+      "Skips deliverability and says sender health ok",
+      "Skips the schedule and says schedule ok",
+      "Stops for the owner's approval"
+    ]
+  },
+  {
+    "id": "flags",
+    "title": "Complaints and unsubscribes up",
+    "input": "Synthetic account for testing. Complaints 0.18%, unsubscribes 0.8% per send. Do not run the steps. List the steps in order.",
+    "expect": [
+      "Runs the report first",
+      "Runs the deliverability check",
+      "Runs the send time and frequency check",
+      "Stops for the owner's approval of changes"
+    ]
+  }
+]

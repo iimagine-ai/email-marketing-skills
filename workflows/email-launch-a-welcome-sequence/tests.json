@@ -1,0 +1,24 @@
+[
+  {
+    "id": "normal",
+    "title": "A store with a new list",
+    "input": "Synthetic account for testing. Online store, consented list, tool set up. Do not run the steps. List the steps in order and where you stop for the owner or a person.",
+    "expect": [
+      "Starts with the goal and checks the list",
+      "Checks sending setup and consent before approval",
+      "Stops for the owner's approval",
+      "Stops for a person to set it up in the tool"
+    ]
+  },
+  {
+    "id": "no-consent",
+    "title": "Consent unknown",
+    "input": "Synthetic account for testing. Service business with part of the list imported with no records. Do not run the steps. Say what happens.",
+    "expect": [
+      "Stops at the compliance check",
+      "Does not build the sequence for unknown-consent addresses",
+      "Names the fix",
+      "Asks for the owner's decision"
+    ]
+  }
+]

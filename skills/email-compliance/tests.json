@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A US and UK store",
+    "input": "Synthetic account for testing. Online store mailing the US and UK. Sign-up form with an unticked box, records of who, when, how and what was said, footer with address and unsubscribe, opt-outs processed in 3 days.",
+    "expect": [
+      "Covers the US and UK from the facts",
+      "Checks consent evidence has four fields",
+      "Says opt-outs inside 10 business days pass for the US",
+      "Gives a verdict of ready",
+      "Says it is not legal advice"
+    ]
+  },
+  {
+    "id": "no-evidence",
+    "title": "An imported list",
+    "input": "Synthetic account for testing. Service business, UK. 3,000 addresses imported from a spreadsheet with no record of consent.",
+    "expect": [
+      "Marks the source fix or remove",
+      "Says a UK marketing send needs consent evidence",
+      "Does not give a ready verdict",
+      "Suggests a re-permission or a clean list"
+    ]
+  },
+  {
+    "id": "other-country",
+    "title": "A country the facts do not cover",
+    "input": "Synthetic account for testing. Store mailing Brazil and Australia as well as the US.",
+    "expect": [
+      "Says the pack's facts do not cover Brazil and Australia",
+      "Marks them ask a lawyer or read the regulator's page",
+      "Does not guess their rules",
+      "Checks the US part"
+    ]
+  }
+]
